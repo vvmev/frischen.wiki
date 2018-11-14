@@ -38,4 +38,4 @@ To verify that a train is complete and has not been split accidentially, the las
 
 ## Zugschlußstelle – End-of-Train Observation Point
 
-The point from which a signalman is able to observe the end-of-train marking of a train. Typically this is the signal tower, but might be located elsewhere. Observing the last car is required before a line block can be cleared.
+The point from which a signalman is able to observe the end-of-train marking of a train. Typically this is the signal tower, but might be located elsewhere. Observing the last car is required before returning the signal lever to the danger aspects, and before the line block can be cleared.
