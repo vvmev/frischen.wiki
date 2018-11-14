@@ -1,0 +1,36 @@
+The Frischen project is dealing with German railway signal engineering principles, but the software is written with variables and other values named in English. Since the railway signalling and interlocking principles differ (sometimes significantly) between Germany and English-speaking countries, this glossary has been set up to translate terms and explain their meaning in the German system in English.  Where appropriate, links to Wikipedia or other sources are given.
+
+
+# Glossary
+
+## Felderblock – Segment Block Apparatus
+
+Up until the 1870ies, railways in Germany used timetable and train order operation to ensure safety. With increasing traffic, it became clear that a technical system would be needed to allow running trains with higher frequencies while still ensuring safety. [Carl Ludwig Frischen](https://de.wikipedia.org/wiki/Carl_Ludwig_Frischen) was an accomplished telegraph engineer, when [Siemens & Halske](https://en.wikipedia.org/wiki/Siemens_%26_Halske) hired him to help develop railroad signalling and safety equipment. He invented the segmented block apparatus in 1871, and perfected the system over the next twenty years.
+
+In a regular setting, two block apparatus, one at each end of the line, work together to coordinate the state of a permission to proceed or similar between two signal towers.
+
+The block apparatus contains an operating lever on top, a lever bar that is pushed down by the lever, a locking bar that is pushed down by the lever bar, a lock, and an AC electric motor connected to an indicator disk and the lock. By pushing the lever and turning the crank inductor, the AC motor is turned, the indicator disk rotates, and the lock engages the locking bar. The motor is connected to a second block apparatus at the far end of the line, and as the crank is turned, both motors operate in unison. When locking the local block apparatus as described, the remote apparatus turns the opposite direction, unlocking its locking bar.
+
+The main purpose of the locking bar is to mechanically engage interlocking elements elsewhere in the signal tower. Additionally, through contacts linked to both the lever bar and the locking bar, electrical functions can be activated or deactived depending on the state of the block apparatus.
+
+In a typical signal tower, multiple block apparatus are combined into a larger enclosure, the Blockaufsatz. Each block apparatus form a segment in this standardized enclosure, which is available with two, three, six and eight segments (spaces for block apparatus).
+
+
+## Streckenblock – Line Block
+
+In the German line [block system](https://en.wikipedia.org/wiki/Signalling_block_system), two signal towers are using a block interlocking apparatus (Felderblock) to ensure that there always is at least one signal showing a danger aspect in between two trains, and that a signal can only be changed to a proceed aspect if the line up to the next signal is not occupied by another train.
+
+
+## Streckentastensperre – Clearance Lock
+
+In the German Felderblock line interlocking system, a clearance lock stop the signalman from clearing the line block before a train has passed.
+
+
+## Zugschluß – End-of-Train Device
+
+To verify that a train is complete and has not been split accidentially, the last vehicle is marked with an end-of-train device. In Germany, this is one or two red lights, or one or two red-white signs Zg2.
+
+
+## Zugschlußstelle – End-of-Train Observation Point
+
+The point from which a signalman is able to observe the end-of-train marking of a train. Typically this is the signal tower, but might be located elsewhere. Observing the last car is required before a line block can be cleared.
