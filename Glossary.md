@@ -3,6 +3,11 @@ The Frischen project is dealing with German railway signal engineering principle
 
 # Glossary
 
+## Fahrstraße – Route
+
+Within a station, turnouts are locked by setting a route in the signal tower. In mechanical signal towers, the mechanical interlocking locks the turnout levers when the route lever (Fahrstraßenhebel) is engaged. The signal lever can not be pulled before the appropriate route lever has been set.
+
+
 ## Felderblock – Segment Block Apparatus
 
 Up until the 1870ies, railways in Germany used timetable and train order operation to ensure safety. With increasing traffic, it became clear that a technical system would be needed to allow running trains with higher frequencies while still ensuring safety. [Carl Ludwig Frischen](https://de.wikipedia.org/wiki/Carl_Ludwig_Frischen) was an accomplished telegraph engineer, when [Siemens & Halske](https://en.wikipedia.org/wiki/Siemens_%26_Halske) hired him to help develop railroad signalling and safety equipment. He invented the segmented block apparatus in 1871, and perfected the system over the next twenty years.
@@ -21,9 +26,9 @@ In a typical signal tower, multiple block apparatus are combined into a larger e
 In the German line [block system](https://en.wikipedia.org/wiki/Signalling_block_system), two signal towers are using a block interlocking apparatus (Felderblock) to ensure that there always is at least one signal showing a danger aspect in between two trains, and that a signal can only be changed to a proceed aspect if the line up to the next signal is not occupied by another train.
 
 
-## Streckentastensperre – Clearance Lock
+## Streckentastensperre – Line Clearance Lock
 
-In the German Felderblock line interlocking system, a clearance lock stop the signalman from clearing the line block before a train has passed.
+In the German Streckenblock line interlocking system, a clearance lock stops the signalman from clearing the line block at the block end apparatus (Blockendfeld) before a train has passed.
 
 
 ## Zugschluß – End-of-Train Device
