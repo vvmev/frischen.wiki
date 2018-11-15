@@ -35,6 +35,7 @@ In the German Streckenblock line interlocking system, a clearance lock stops the
 
 To verify that a train is complete and has not been split accidentially, the last vehicle is marked with an end-of-train device. In Germany, this is one or two red lights, or one or two red-white signs Zg2.
 
+## Wiederholungssperre
 
 ## Zugschlußstelle – End-of-Train Observation Point
 
