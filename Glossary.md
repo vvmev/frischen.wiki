@@ -28,15 +28,18 @@ In a typical signal tower, multiple block apparatus are combined into a larger e
 Germany has had a number of signal aspect systems over the course of its railway history, each defining a set of aspects and other signals. In Frischen, we're concentrating on the system as employed from about 1900, the HV system.
 
 In the [HV system](http://www.stellwerke.de/signal/deutsch/hv.html), these signal aspects are commonly used:
+
 Home signal:
 * Hp0: Stop for trains and shunting units (1956 definition)
 * Hp1: Proceed with full speed.
 * Hp2: Proceed with reduced speed.
 * Zs1: Alternate signal. If the home signal cannot be set to Hp1 or Hp2, the signalman can use a substitute procedure to set the alternate signal. This allows the engineer to proceed with reduced speed until the next home signal.
-Distant signal
+
+Distant signal:
 * Vr0: Expect to stop at home signal (Hp0). If a distant signal is mounted on the same mast as a home signal, and that home signal is showing Hp0, the distant signal is turned off regardless of it's home signal aspect.
 * Vr1: Expect to proceed at full speed at home signal (Hp1)
 * Vr2: Expect to proceed at reduced speed at home signal (Hp2)
+
 Shunting signal:
 * Hp0 or Sh0: stop for shunting units.
 * Sh1: shunting units can proceed.
