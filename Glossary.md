@@ -41,8 +41,8 @@ Distant signal:
 * Vr2: Expect to proceed at reduced speed at home signal (Hp2)
 
 Shunting signal:
-* Hp0 or Sh0: stop for shunting units.
-* Sh1: shunting units can proceed.
+* Hp0 or Sh0: Stop for trains and shunting units.
+* Sh1: Shunting units can proceed.
 
 
 ## Streckenblock – Line Block
