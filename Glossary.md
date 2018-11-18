@@ -23,6 +23,15 @@ The main purpose of the locking bar is to mechanically engage interlocking eleme
 In a typical signal tower, multiple block apparatus are combined into a larger enclosure, the Blockaufsatz. Each block apparatus form a segment in this standardized enclosure, which is available with two, three, six and eight segments (spaces for block apparatus).
 
 
+## Hilfshandlung – Substitute Procedure
+
+In the course of normal operations, the signal tower ensures that no dangerous situation can arise from operating the signal tower. In case of some technical problem or an operational mistake, this means that the signal tower will not allow a signal to be set to proceed aspect, hindering train operations. In this case, substitute procedures are available to override some of the safety mechanism in the signal tower, to get the train going in spite of these problems. Safety of the train movement now rests solely with the signalman.
+
+To ensure proper accountability, the use of most substitute procedures requires an entry in the tower logbook, stating the time the procedure was employed, as well as the reason for employing it. Levers, buttons, etc. that are involved in these alternate procedures have a seal that must be broken to use the device (in older mechanical signal towers) or a counter that counts each activation. If there is a counter, the number has to be recorded in the logbook as well.
+
+On shift change, the incoming signalman has to verify all seals, and check counters against logbook entries.
+
+
 ## Signalbegriff – Signal Aspect
 
 Germany has had a number of signal aspect systems over the course of its railway history, each defining a set of aspects and other signals. In Frischen, we're concentrating on the system as employed from about 1900, the HV system.
@@ -55,19 +64,20 @@ In the German line [block system](https://en.wikipedia.org/wiki/Signalling_block
 In the German Streckenblock line interlocking system, a clearance lock stops the signalman from clearing the line block at the block end apparatus (Blockendfeld) before a train has passed.
 
 
-## Hilfshandlung – Substitute Procedure
+## Weiche – Turnout
 
-In the course of normal operations, the signal tower ensures that no dangerous situation can arise from operating the signal tower. In case of some technical problem or an operational mistake, this means that the signal tower will not allow a signal to be set to proceed aspect, hindering train operations. In this case, substitute procedures are available to override some of the safety mechanism in the signal tower, to get the train going in spite of these problems. Safety of the train movement now rests solely with the signalman.
+In Frischen, we use [_turnout_](https://en.wikipedia.org/wiki/Railroad_switch) to avoid confusion with the programming language construct `switch`.
 
-To ensure proper accountability, the use of most substitute procedures requires an entry in the tower logbook, stating the time the procedure was employed, as well as the reason for employing it. Levers, buttons, etc. that are involved in these alternate procedures have a seal that must be broken to use the device (in older mechanical signal towers) or a counter that counts each activation. If there is a counter, the number has to be recorded in the logbook as well.
 
-On shift change, the incoming signalman has to verify all seals, and check counters against logbook entries.
+## Wiederholungssperre – Repetition Lock
+
+To avoid two train movements on a single permission (such as setting a signal to the proceed aspect twice in a row), a repetition lock engages after the first operation, and prohibits any subsequent operation until reset. 
+
 
 ## Zugschluß – End-of-Train Device
 
 To verify that a train is complete and has not been split accidentially, the last vehicle is marked with an end-of-train device. In Germany, this is one or two red lights, or one or two red-white signs Zg2.
 
-## Wiederholungssperre
 
 ## Zugschlußstelle – End-of-Train Observation Point
 
